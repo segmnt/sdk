@@ -1,6 +1,6 @@
 # segmnt SDK for TypeScript
 
-segmnt is video infrastructure. Upload through one API and we encode, store, secure and stream it on your own domain.
+segmnt is video infrastructure. Upload through one API and we encode, store, secure and stream it on your own domain. Uploads are encoded automatically to HLS up to 4K depending on your plan.
 
 Small TypeScript client for the segmnt API. It has no runtime dependencies and uses `fetch`. Three parts, each usable on its own:
 
